@@ -21,3 +21,11 @@
 
 [참고 링크](https://www.huskyhoochu.com/issue-based-version-control-201/)
 
+
+
+## 폴더 구조 및 파일명 컨벤션
+1. `screens` 폴더에는 스크린만 남기기
+2. 해당 `screens` 안에 너무 많은 내용이 들어가서 파일 분리해야 할 경우, `components` 폴더 안에서 분리하기
+3. `services` 폴더 안의 네이밍 컨벤션: `xxxx-serviece.tsx`
+
+[참고 링크](https://github.com/team-mokcha/corabal-beta/discussions/22#discussioncomment-1330695)
